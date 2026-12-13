@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Учебни ресурси</title>
+
+    <link rel="stylesheet" href="resources.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Учебни ресурси</h1>
+
+        <nav>
+            <ul class="Navigation">
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="resources.html">Учебни ресурси</a></li>
+                <li><a href="inspiration.html">Вдъхновение</a></li>
+                <li><button id="btnTheme">Dark</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="Resources">
+
+            <h2>Открий нови знания</h2>
+
+            <p>
+                Тук можеш да намериш полезни ресурси
+                за изучаване на програмиране и уеб разработка.
+            </p>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Търси ресурс..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">Всички категории</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+                <option value="programming">Програмиране</option>
+            </select>
+
+            <div id="resourcesList" class="ResourcesList">
+            </div>
+
+            <p id="noResults"></p>
+
+        </section>
+
+        <section class="github-section">
+            <h2>GitHub проекти</h2>
+
+            <p>
+                Разгледай реални проекти на други програмисти,
+                свързани с избраната технология.
+            </p>
+
+            <select id="githubLanguage">
+                <option value="javascript">JavaScript</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+            </select>
+
+            <button id="githubSearchButton">
+                Намери проекти
+            </button>
+
+            <p id="githubLoading"></p>
+            <p id="githubError"></p>
+
+            <div id="githubProjects"></div>
+          </section>
+          
+    </main>
+
+    <footer>
+        <p>Моето интерактивно портфолио</p>
+    </footer>
+
+    <script src="resources.js"></script>
+
+</body>
+</html>
