@@ -1,0 +1,207 @@
+* 
+{
+    box-sizing: border-box;
+}
+
+body 
+{
+    margin: 0;
+    padding: 25px;
+    background-color: #f1f4f8;
+    font-family: Arial, sans-serif;
+    color: #26364d;
+}
+
+header,
+main,
+footer 
+{
+    max-width: 1200px;
+    margin: auto;
+}
+
+h1 
+{
+    text-align: center;
+    color: #203653;
+}
+
+.Navigation 
+{
+    background-color: #203653;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 14px 22px;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.Navigation a 
+{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.Navigation a:hover 
+{
+    color: #8bc7f2;
+}
+
+.Navigation li:last-child {
+    margin-left: auto;
+}
+
+.Inspiration 
+{
+    background-color: white;
+    border: 1px solid #dce3ec;
+    border-radius: 12px;
+    padding: 40px;
+    margin-top: 25px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(30, 60, 100, 0.08);
+}
+
+.Inspiration h2 
+{
+    color: #254b75;
+}
+
+.QuoteCard 
+{
+    background-color: #f1f4f8;
+    border-left: 5px solid #287fbd;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 30px 0;
+}
+
+#quoteText 
+{
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+#quoteAuthor 
+{
+    color: #287fbd;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#newQuoteButton 
+{
+    background-color: #287fbd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#newQuoteButton:hover 
+{
+    background-color: #203653;
+}
+
+#newQuoteButton:disabled 
+{
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#loadingMessage 
+{
+    color: #287fbd;
+}
+
+#errorMessage 
+{
+    color: #c0392b;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .Inspiration {
+        padding: 20px;
+    }
+
+    .Navigation {
+        gap: 15px;
+    }
+
+    #quoteText {
+        font-size: 18px;
+    }
+}
+
+
+body.dark-theme {
+    background-color: #172333;
+    color: #e5edf7;
+}
+
+.dark-theme h1,
+.dark-theme h2 {
+    color: #e5edf7;
+}
+
+.dark-theme .Inspiration {
+    background-color: #26364b;
+    border-color: #40536d;
+}
+
+.dark-theme .QuoteCard {
+    background-color: #35465d;
+    border-color: #536780;
+    border-left: 5px solid #287fbd;
+}
+
+.dark-theme #quoteText {
+    color: #e5edf7;
+}
+
+.dark-theme #quoteAuthor {
+    color: #8bc7f2;
+}
+
+.dark-theme footer {
+    color: #c4d0df;
+}
+
+#btnTheme {
+    background-color: #287fbd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btnTheme:hover {
+    background-color: #203653;
+}
+
+.dark-theme #btnTheme {
+    background-color: #416b9b;
+    color: white;
+}
+
+.dark-theme #btnTheme:hover {
+    background-color: #5488ba;
+}

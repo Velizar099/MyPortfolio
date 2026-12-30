@@ -1,0 +1,245 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background-color: #f1f4f8;
+    font-family: Arial, sans-serif;
+    color: #26364d;
+}
+
+header,
+main,
+footer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #203653;
+}
+
+h2 {
+    color: #254b75;
+}
+
+.Navigation {
+    background-color: #203653;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 14px 22px;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.Navigation a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.Navigation a:hover {
+    color: #8bc7f2;
+}
+
+.Navigation li:last-child {
+    margin-left: auto;
+}
+
+.Resources {
+    background-color: white;
+    border: 1px solid #dce3ec;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px rgba(30, 60, 100, 0.08);
+}
+
+#searchInput,
+#categoryFilter {
+    padding: 12px;
+    border: 1px solid #c4d0df;
+    border-radius: 8px;
+    margin: 10px 5px 20px 0;
+}
+
+#searchInput {
+    width: 60%;
+}
+
+.ResourcesList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.ResourceCard {
+    flex: 1 1 250px;
+    padding: 20px;
+    background-color: #f6f8fb;
+    border: 1px solid #dce3ec;
+    border-radius: 10px;
+}
+
+.ResourceCard a {
+    color: #287fbd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.ResourceCard a:hover {
+    text-decoration: underline;
+}
+
+.github-section {
+    background-color: white;
+    border: 1px solid #dce3ec;
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px rgba(30, 60, 100, 0.08);
+}
+
+#githubLanguage 
+{
+    padding: 12px;
+    border: 1px solid #c4d0df;
+    border-radius: 8px;
+    margin: 10px 5px 20px 0;
+}
+
+#githubSearchButton 
+{
+    padding: 12px 18px;
+    background-color: #203653;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#githubSearchButton:hover 
+{
+    background-color: #287fbd;
+}
+
+.github-card 
+{
+    background-color: #f6f8fb;
+    border: 1px solid #dce3ec;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.github-card a 
+{
+    color: #287fbd;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.github-card a:hover 
+{
+    text-decoration: underline;
+}
+
+footer 
+{
+    text-align: center;
+    margin-top: 30px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .Resources {
+        padding: 18px;
+    }
+
+    #searchInput {
+        width: 100%;
+    }
+
+    #categoryFilter {
+        width: 100%;
+    }
+
+    .github-section {
+    padding: 18px;
+    }
+
+    #githubLanguage,
+    #githubSearchButton {
+    width: 100%;
+    margin: 8px 0;
+    }
+}
+
+
+body.dark-theme {
+    background-color: #172333;
+    color: #e5edf7;
+}
+
+.dark-theme h1,
+.dark-theme h2 {
+    color: #e5edf7;
+}
+
+.dark-theme .Resources,
+.dark-theme .github-section {
+    background-color: #26364b;
+    border-color: #40536d;
+}
+
+.dark-theme p {
+    color: #c4d0df;
+}
+
+.dark-theme .ResourceCard,
+.dark-theme .github-card {
+    background-color: #35465d;
+    border-color: #536780;
+}
+
+.dark-theme input,
+.dark-theme select {
+    background-color: #35465d;
+    color: white;
+    border-color: #536780;
+}
+
+.dark-theme footer {
+    color: #c4d0df;
+}
+
+#btnTheme {
+    background-color: #287fbd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btnTheme:hover {
+    background-color: #203653;
+}
+
+.dark-theme #btnTheme {
+    background-color: #416b9b;
+    color: white;
+}
+
+.dark-theme #btnTheme:hover {
+    background-color: #5488ba;
+}
