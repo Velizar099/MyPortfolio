@@ -117,14 +117,12 @@ button:hover
     flex: 1.5 1 300px;
 }
 
-
 p
 {
     color: #52647a;
     line-height: 1.7;
     font-size: 16px;
 }
-
 
 .UchebenPlan
 {
@@ -284,7 +282,6 @@ body.dark-theme h2 {
     color: #e5edf7;
 }
 
-
 body.dark-theme #Intro,
 body.dark-theme #Interesi,
 body.dark-theme #Uchastie,
@@ -299,48 +296,41 @@ body.dark-theme p {
     color: #c4d0df;
 }
 
-body.dark-theme #txt
-{
+body.dark-theme #txt{
     background-color: #35465d;
     color: white;
     border-color: #536780;
 }
 
 
-body.dark-theme #goalslist li
-{
+body.dark-theme #goalslist li{
     background-color: #35465d;
     border-color: #536780;
     color: white;
 }
 
 
-body.dark-theme button
-{
+body.dark-theme button{
     background-color: #416b9b;
     color: white;
     border-color: #536780;
 }
 
-body.dark-theme button:hover
-{
+body.dark-theme button:hover{
     background-color: #5488ba;
 }
 
 
-body.dark-theme .Filter button
-{
+body.dark-theme .Filter button{
     background-color: #35465d;
     color: white;
 }
 
-body.dark-theme footer
-{
+body.dark-theme footer{
     color: #c4d0df;
 }
 
-.Progress
-{
+.Progress{
     background-color: #f1f6fc;
     border-radius: 10px;
     padding: 18px;
@@ -352,8 +342,7 @@ body.dark-theme footer
     margin: 8px 0;
 }
 
-.ProgressBar
-{
+.ProgressBar{
     width: 100%;
     height: 14px;
     background-color: #dce5ef;
@@ -362,20 +351,45 @@ body.dark-theme footer
     margin-top: 12px;
 }
 
-#progressBar
-{
+#progressBar{
     width: 0%;
     height: 100%;
     background-color: #287fbd;
     border-radius: 10px;
 }
 
-body.dark-theme .Progress
-{
+body.dark-theme .Progress{
     background-color: #35465d;
 }
 
-body.dark-theme .ProgressBar
-{
+body.dark-theme .ProgressBar{
     background-color: #536780;
+}
+
+#btnLanguage {
+    background-color: #287fbd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btnLanguage:hover {
+    background-color: #203653;
+}
+
+#btnLanguage:focus-visible {
+    outline: 3px solid #f0a500;
+    outline-offset: 4px;
+}
+
+.dark-theme #btnLanguage {
+    background-color: #416b9b;
+    color: white;
+}
+
+.dark-theme #btnLanguage:hover {
+    background-color: #5488ba;
 }

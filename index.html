@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Моето интерактивно портфолио</title>
+    <title data-bg="Моето интерактивно портфолио" data-en="My interactive portfolio">
+        Моето интерактивно портфолио
+    </title>
 
     <link rel="stylesheet" href="index.css">
 </head>
@@ -13,44 +15,44 @@
 <body>
 
     <header>
-        <h1>
+        <h1 data-bg="Моето интерактивно портфолио" data-en="My interactive portfolio">
             Моето интерактивно портфолио
         </h1>
 
         <nav>
             <ul class="Navigation">
                 <li>
-                    <a href="#Intro">
+                    <a href="#Intro" data-bg="За мен" data-en="About me">
                         За мен
                     </a>
                 </li>
 
                 <li>
-                    <a href="#Interesi">
+                    <a href="#Interesi" data-bg="Интереси" data-en="Interests">
                         Интереси
                     </a>
                 </li>
 
                 <li>
-                    <a href="#Uchastie">
+                    <a href="#Uchastie" data-bg="Кандидатстване" data-en="Application">
                         Кандидатстване
                     </a>
                 </li>
 
                 <li>
-                    <a href="#ZaNauchavane">
+                    <a href="#ZaNauchavane" data-bg="Моите цели" data-en="My goals">
                         Моите цели
                     </a>
                 </li>
                 
                 <li>
-                    <a href="resources.html">
+                    <a href="resources.html" data-bg="Учебни ресурси" data-en="Learning resources">
                         Учебни ресурси
                     </a>
                 </li>
 
                 <li>
-                    <a href="inspiration.html">
+                    <a href="inspiration.html" data-bg="Вдъхновение" data-en="Inspiration">
                        Вдъхновение
                     </a>
                 </li>
@@ -60,6 +62,12 @@
                         Dark
                     </button>
                 </li>
+
+                <li>
+                    <button id="btnLanguage">
+                        EN
+                    </button>
+                </li>
             </ul>
         </nav>
     </header>
@@ -67,33 +75,39 @@
     <main>
 
         <section id="Intro">
-            <h2>
+            <h2 data-bg="Здравейте!" data-en="Hello!">
                 Здравейте!
             </h2>
-            <p>
-                Добре дошли в моето интерактивно портфолио.
-                Тук представям своите интереси, умения и цели
-                за бъдещото си развитие в областта на
-                информационните технологии.
+            <p data-bg="Добре дошли в моето интерактивно портфолио. Тук представям своите интереси, умения и цели за бъдещото си развитие в областта на информационните технологии."
+            data-en="Welcome to my interactive portfolio. Here I present my interests, skills, and goals for my future development in the field of information technology.">
+                    Добре дошли в моето интерактивно портфолио.
+                    Тук представям своите интереси, умения и цели
+                    за бъдещото си развитие в областта на
+                    информационните технологии.
             </p>
         </section>
 
         <div class="sections">
 
             <section id="Interesi">
-                <h2>
+                <h2 data-bg="Моите интереси" data-en="My interests">
                     Моите интереси
                 </h2>
-                <p>
+                <p data-bg="Моите интереси са насочени към компютрите и информационните технологии."
+                    data-en="My interests are focused on computers and information technology.">
                     Моите интереси са насочени към компютрите
                     и информационните технологии.
                 </p>
             </section>
 
             <section id="Uchastie">
-                <h2>Защо искам да участвам?</h2>
+                <h2 data-bg="Защо искам да участвам?" data-en="Why do I want to participate?">
+                    Защо искам да участвам?
+                </h2>
 
-                <p>
+                <p data-bg="Искам да участвам в стажа, за да придобия ценен практически опит, който ще ми бъде от полза в бъдеще. Вече имам познания по програмиране на езика C# и желая да разширя уменията си в уеб разработката."
+                    data-en="I want to participate in the internship to gain valuable practical experience that will benefit me in the future. I already have programming knowledge in C# and want to expand my skills in web development.">
+                    
                     Искам да участвам в стажа, за да придобия
                     ценен практически опит, който ще ми бъде
                     от полза в бъдеще. Вече имам познания по
@@ -103,95 +117,163 @@
             </section>
 
             <section id="ZaNauchavane">
-                <h2>Какво искам да науча?</h2>
+                <h2 data-bg="Какво искам да науча?" data-en="What do I want to learn?">
+                    Какво искам да науча?
+                </h2>
 
                 <p>
-                    <strong>1. Уеб разработка</strong><br>
-                    Да придобия по-задълбочени знания за
-                    създаването на уебсайтове и приложения.
+                    <strong data-bg="1. Уеб разработка" data-en="1. Web development">
+                        1. Уеб разработка
+                    </strong><br>
+
+                    <span
+                        data-bg="Да придобия по-задълбочени знания за създаването на уебсайтове и приложения."
+                        data-en="To gain deeper knowledge of creating websites and applications.">
+                        Да придобия по-задълбочени знания за
+                        създаването на уебсайтове и приложения.
+                    </span>
                     <br>
-                    <strong>Първа стъпка:</strong> Да създам
-                    собствен уебсайт с HTML, CSS и JavaScript.
+
+                    <strong data-bg="Първа стъпка:" data-en="First step:">
+                        Първа стъпка:
+                    </strong>
+
+                    <span
+                        data-bg="Да създам собствен уебсайт с HTML, CSS и JavaScript."
+                        data-en="To create my own website using HTML, CSS, and JavaScript.">
+                        Да създам собствен уебсайт с HTML, CSS и JavaScript.
+                    </span>
                 </p>
 
                 <p>
-                    <strong>2. Програмиране</strong><br>
-                    Да развия логическото си мислене и да
-                    решавам по-сложни програмни задачи.
+                    <strong data-bg="2. Програмиране" data-en="2. Programming">
+                        2. Програмиране
+                    </strong><br>
+
+                    <span
+                        data-bg="Да развия логическото си мислене и да решавам по-сложни програмни задачи."
+                        data-en="To improve my logical thinking and solve more complex programming problems.">
+                        Да развия логическото си мислене и да
+                        решавам по-сложни програмни задачи.
+                    </span>
                     <br>
-                    <strong>Първа стъпка:</strong> Да решавам
-                    редовно практически задачи с JavaScript.
+
+                    <strong data-bg="Първа стъпка:" data-en="First step:">
+                        Първа стъпка:
+                    </strong>
+
+                    <span
+                        data-bg="Да решавам редовно практически задачи с JavaScript."
+                        data-en="To regularly solve practical JavaScript exercises.">
+                        Да решавам редовно практически задачи с JavaScript.
+                    </span>
                 </p>
 
                 <p>
-                    <strong>3. Бази данни</strong><br>
-                    Да разбера как се съхранява и обработва
-                    информация в бази данни.
+                    <strong data-bg="3. Бази данни" data-en="3. Databases">
+                        3. Бази данни
+                    </strong><br>
+
+                    <span
+                        data-bg="Да разбера как се съхранява и обработва информация в бази данни."
+                        data-en="To understand how information is stored and processed in databases.">
+                        Да разбера как се съхранява и обработва
+                        информация в бази данни.
+                    </span>
                     <br>
-                    <strong>Първа стъпка:</strong> Да науча
-                    основните SQL команди и да създам малка
-                    примерна база данни.
+
+                    <strong data-bg="Първа стъпка:" data-en="First step:">
+                        Първа стъпка:
+                    </strong>
+
+                    <span
+                        data-bg="Да науча основните SQL команди и да създам малка примерна база данни."
+                        data-en="To learn the basic SQL commands and create a small sample database.">
+                        Да науча основните SQL команди и да създам
+                        малка примерна база данни.
+                    </span>
                 </p>
             </section>
 
         </div>
+            <section class="UchebenPlan">
 
-        <section class="UchebenPlan">
+                <h2 data-bg="Моят учебен план" data-en="My learning plan">
+                    Моят учебен план
+                </h2>
 
-            <h2>Моят учебен план</h2>
+                <p
+                    data-bg="Тук следя своите учебни цели и отбелязвам постигнатия напредък."
+                    data-en="Here I track my learning goals and monitor my progress.">
+                    Тук следя своите учебни цели и отбелязвам
+                    постигнатия напредък.
+                </p>
 
-            <p>
-                Тук следя своите учебни цели и отбелязвам
-                постигнатия напредък.
-            </p>
+                <div class="Filter">
+                    <button id="btnFilterAll" data-bg="Всички" data-en="All">
+                        Всички
+                    </button>
 
-            <div class="Filter">
-                <button id="btnFilterAll">
-                    Всички
-                </button>
+                    <button id="btnFilterActive" data-bg="Активни" data-en="Active">
+                        Активни
+                    </button>
 
-                <button id="btnFilterActive">
-                    Активни
-                </button>
+                    <button id="btnFilterCompleted" data-bg="Завършени" data-en="Completed">
+                        Завършени
+                    </button>
+                </div>
 
-                <button id="btnFilterCompleted">
-                    Завършени
-                </button>
-            </div>
+                <div>
+                    <input
+                        id="txt"
+                        type="text"
+                        placeholder="Въведи нова учебна цел..."
+                        data-bg-placeholder="Въведи нова учебна цел..."
+                        data-en-placeholder="Enter a new learning goal..."
+                    >
 
-            <div>
-                <input
-                    id="txt"
-                    type="text"
-                    placeholder="Въведи нова учебна цел..."
-                >
+                    <button id="btnAdd" data-bg="Добави цел" data-en="Add goal">
+                        Добави цел
+                    </button>
+                </div>
 
-                <button id="btnAdd">
-                    Добави цел
-                </button>
-            </div>
+                <div class="Planove">
+                    <ol id="goalslist"></ol>
 
-            <div class="Planove">
-                <ol id="goalslist"></ol>
+                    <p id="emptyMessage"></p>
+                </div>
 
-                  <p id="emptyMessage"></p>
-            </div>
+                <div class="Progress">
+                    <h3 data-bg="Моят напредък" data-en="My progress">
+                        Моят напредък
+                    </h3>
 
-            <div class="Progress">
-               <h3>Моят напредък</h3>
+                    <p>
+                        <span data-bg="Общ брой цели:" data-en="Total goals:">
+                            Общ брой цели:
+                        </span>
+                        <span id="totalGoals">0</span>
+                    </p>
 
-                <p>Общ брой цели: <span id="totalGoals">0</span></p>
+                    <p>
+                        <span data-bg="Завършени цели:" data-en="Completed goals:">
+                            Завършени цели:
+                        </span>
+                        <span id="completedGoals">0</span>
+                    </p>
 
-                <p>Завършени цели: <span id="completedGoals">0</span></p>
+                    <p>
+                        <span data-bg="Изпълнение:" data-en="Progress:">
+                            Изпълнение:
+                        </span>
+                        <span id="progressPercent">0%</span>
+                    </p>
 
-                <p>Изпълнение: <span id="progressPercent">0%</span></p>
-
-            <div class="ProgressBar">
-        <div id="progressBar"></div>
-    </div>
-</div>
-        </section>
-
+                    <div class="ProgressBar">
+                        <div id="progressBar"></div>
+                    </div>
+                </div>
+            </section>
     </main>
 
     <footer>
@@ -199,6 +281,7 @@
     </footer>
 
     <script src="theme.js"></script>
+    <script src="language.js"></script>
     <script src="index.js"></script>
 
 </body>

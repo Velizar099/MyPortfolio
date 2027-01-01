@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ежедневно вдъхновение</title>
+    <title data-bg="Ежедневно вдъхновение" data-en="Daily Inspiration">
+        Ежедневно вдъхновение
+    </title>
 
     <link rel="stylesheet" href="inspiration.css">
 </head>
@@ -13,14 +15,17 @@
 <body>
 
     <header>
-        <h1>Ежедневно вдъхновение</h1>
+        <h1 data-bg="Ежедневно вдъхновение" data-en="Daily Inspiration">
+            Ежедневно вдъхновение
+        </h1>
 
         <nav>
             <ul class="Navigation">
-                <li><a href="index.html">Начало</a></li>
-                <li><a href="resources.html">Учебни ресурси</a></li>
-                <li><a href="inspiration.html">Вдъхновение</a></li>
+                <li><a href="index.html" data-bg="Начало" data-en="Home">Начало</a></li>
+                <li><a href="resources.html" data-bg="Учебни ресурси" data-en="Learning Resources">Учебни ресурси</a></li>
+                <li><a href="inspiration.html" data-bg="Вдъхновение" data-en="Inspiration">Вдъхновение</a></li>
                 <li><button id="btnTheme">Dark</button></li>
+                <li><button id="btnLanguage">EN</button></li>
             </ul>
         </nav>
     </header>
@@ -29,16 +34,20 @@
 
         <section class="Inspiration">
 
-            <h2>Мисъл за деня</h2>
+            <h2 data-bg="Мисъл за деня" data-en="Thought of the Day">
+                Мисъл за деня
+            </h2>
 
-            <p>
+            <p data-bg="Понякога една добра мисъл е достатъчна, за да погледнем на нещата по различен начин."
+            data-en="Sometimes a good thought is enough to help us see things differently.">
                 Понякога една добра мисъл е достатъчна,
                 за да погледнем на нещата по различен начин.
             </p>
 
             <div class="QuoteCard">
 
-                <p id="quoteText">
+                <p id="quoteText" data-bg="Натисни бутона, за да получиш своята мисъл!"
+                data-en="Press the button to get your thought!">
                     Натисни бутона, за да получиш своята мисъл!
                 </p>
 
@@ -46,22 +55,26 @@
 
             </div>
 
-            <button id="newQuoteButton">
+            <button id="newQuoteButton" data-bg="Нова мисъл"
+            data-en="New Thought">
                 Нова мисъл
             </button>
 
-            <p id="loadingMessage"></p>
+            <p id="loadingMessage" aria-live="polite" role="status"></p>
 
-            <p id="errorMessage"></p>
+            <p id="errorMessage" aria-live="assertive" role="alert"></p>
 
         </section>
     </main>
 
     <footer>
-        <p>Моето интерактивно портфолио</p>
+        <p data-bg="Моето интерактивно портфолио" data-en="My Interactive Portfolio">
+            Моето интерактивно портфолио
+        </p>
     </footer>
 
     <script src="theme.js"></script>
+    <script src="language.js"></script>
     <script src="inspiration.js"></script>
 
 </body>

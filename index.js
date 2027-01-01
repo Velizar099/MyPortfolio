@@ -12,10 +12,20 @@ const completedGoals = document.getElementById("completedGoals");
 const progressPercent = document.getElementById("progressPercent");
 const progressBar = document.getElementById("progressBar");
 
+function translate(bg, en)
+{
+    let language = localStorage.getItem("language");
+    if(language == "en")
+    {
+        return en;
+    }
+    return bg;
+}
+
 let defaultGoals = [
-    { text: "Да науча HTML, CSS и JavaScript", completed: false },
-    { text: "Да решавам по-сложни задачи с JavaScript", completed: false },
-    { text: "Да науча основните SQL команди", completed: false }
+    { bg: "Да науча HTML, CSS и JavaScript", en: "Learn HTML, CSS and JavaScript" },
+    { bg: "Да решавам по-сложни задачи с JavaScript", en: "Solve more advanced JavaScript problems" },
+    { bg: "Да науча основните SQL команди", en: "Learn the basic SQL commands" }
 ];
 
 let savedGoals = localStorage.getItem("goals");
@@ -23,13 +33,36 @@ let goalsData;
 
 if(savedGoals == null)
 {
-    goalsData = defaultGoals;
+    goalsData = [];
+
+    for(let i = 0; i < defaultGoals.length; i++)
+    {
+        goalsData.push({
+            text: defaultGoals[i].bg,
+            completed: false
+        });
+    }
 }
 else
 {
     goalsData = JSON.parse(savedGoals);
 }
 
+function updateDefaultGoals()
+{
+    for(let i = 0; i < 3 && i < goalsData.length; i++)
+    {
+        if(localStorage.getItem("language") == "en")
+        {
+            goalsData[i].text = defaultGoals[i].en;
+        }
+        else
+        {
+            goalsData[i].text = defaultGoals[i].bg;
+        }
+    }
+    saveGoals();
+}
 
 function saveGoals()
 {
@@ -90,11 +123,11 @@ function showGoals()
 
         if(goalsData[i].completed == true)
         {
-            btnComplete.textContent = "Върни";
+            btnComplete.textContent = translate("Върни", "Undo");
         }
         else
         {
-            btnComplete.textContent = "Завърши";
+            btnComplete.textContent = translate("Завърши", "Complete");
         }
 
         btnComplete.onclick = function()
@@ -109,11 +142,11 @@ function showGoals()
         plan.append(btnComplete);
 
         const btnDelete = document.createElement("button");
-        btnDelete.textContent = "Изтрий";
+        btnDelete.textContent = translate("Изтрий", "Delete");
 
         btnDelete.onclick = function()
         {
-            if(confirm("Сигурни ли сте, че искате да изтриете тази цел?"))
+            if(confirm(translate("Сигурни ли сте, че искате да изтриете тази цел?","Are you sure you want to delete this goal?")))
             {
                 goalsData.splice(i, 1);
 
@@ -140,11 +173,13 @@ function showGoals()
 
     if(goalsData.length == 0)
     {
-        emptyMessage.textContent = "Все още нямате добавени учебни цели.";
+        emptyMessage.textContent = translate(
+        "Все още нямате добавени учебни цели.","You haven't added any learning goals yet.");
     }
     else if(goalsList.children.length == 0)
     {
-        emptyMessage.textContent = "Няма цели, които отговарят на този филтър.";
+        emptyMessage.textContent = translate(
+        "Няма цели, които отговарят на този филтър.","No goals match this filter.");
     }
 }
 
@@ -154,7 +189,7 @@ btnAdd.onclick = function()
 
     if(text == "")
     {
-        alert("Трябва да въведете цел!");
+        alert(translate("Трябва да въведете цел!","You must enter a goal!"));
         return;
     }
 
@@ -166,7 +201,7 @@ btnAdd.onclick = function()
 
         if(existingText == newText)
         {
-            alert("Тази цел вече съществува!");
+            alert(translate("Тази цел вече съществува!","This goal already exists!"));
             return;
         }
     }
@@ -203,6 +238,6 @@ btnFilterCompleted.onclick = function()
     showGoals();
 }
 
-saveGoals();
+updateDefaultGoals();
 showGoals();
 updateProgress();

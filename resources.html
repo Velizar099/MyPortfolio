@@ -13,14 +13,17 @@
 <body>
 
     <header>
-        <h1>Учебни ресурси</h1>
+        <h1 data-bg="Учебни ресурси" data-en="Learning resources">
+            Учебни ресурси
+        </h1>
 
         <nav>
             <ul class="Navigation">
-                <li><a href="index.html">Начало</a></li>
-                <li><a href="resources.html">Учебни ресурси</a></li>
-                <li><a href="inspiration.html">Вдъхновение</a></li>
+                <li><a href="index.html" data-bg="Начало" data-en="Home">Начало</a></li>
+                <li><a href="resources.html" data-bg="Учебни ресурси" data-en="Learning resources">Учебни ресурси</a></li>
+                <li><a href="inspiration.html" data-bg="Вдъхновение" data-en="Inspiration">Вдъхновение</a></li>
                 <li><button id="btnTheme">Dark</button></li>
+                <li><button id="btnLanguage">EN</button></li>
             </ul>
         </nav>
     </header>
@@ -29,25 +32,35 @@
 
         <section class="Resources">
 
-            <h2>Открий нови знания</h2>
+            <h2 data-bg="Открий нови знания" data-en="Discover new knowledge">
+                Открий нови знания
+            </h2>
 
-            <p>
+            <p data-bg="Тук можеш да намериш полезни ресурси за изучаване на програмиране и уеб разработка."
+            data-en="Here you can find useful resources for learning programming and web development.">
                 Тук можеш да намериш полезни ресурси
                 за изучаване на програмиране и уеб разработка.
             </p>
 
             <input
+                
                 type="text"
                 id="searchInput"
                 placeholder="Търси ресурс..."
+                data-bg-placeholder="Търси ресурс..."
+                data-en-placeholder="Search for a resource..."
             >
 
             <select id="categoryFilter">
-                <option value="all">Всички категории</option>
+                <option value="all" data-bg="Всички категории" data-en="All categories">
+                    Всички категории
+                </option>
                 <option value="html">HTML</option>
                 <option value="css">CSS</option>
                 <option value="javascript">JavaScript</option>
-                <option value="programming">Програмиране</option>
+                <option value="programming" data-bg="Програмиране" data-en="Programming">
+                    Програмиране
+                </option>
             </select>
 
             <div id="resourcesList" class="ResourcesList">
@@ -58,9 +71,12 @@
         </section>
 
         <section class="github-section">
-            <h2>GitHub проекти</h2>
+            <h2 data-bg="GitHub проекти" data-en="GitHub projects">
+                GitHub проекти
+            </h2>
 
-            <p>
+            <p data-bg="Разгледай реални проекти на други програмисти, свързани с избраната технология."
+            data-en="Explore real projects by other programmers related to the selected technology.">
                 Разгледай реални проекти на други програмисти,
                 свързани с избраната технология.
             </p>
@@ -71,7 +87,7 @@
                 <option value="css">CSS</option>
             </select>
 
-            <button id="githubSearchButton">
+            <button id="githubSearchButton" data-bg="Намери проекти" data-en="Find projects">>
                 Намери проекти
             </button>
 
@@ -84,10 +100,14 @@
     </main>
 
     <footer>
-        <p>Моето интерактивно портфолио</p>
+        <p data-bg="Моето интерактивно портфолио"
+            data-en="My interactive portfolio">
+            Моето интерактивно портфолио
+        </p>
     </footer>
 
     <script src="theme.js"></script>
+    <script src="language.js"></script>
     <script src="resources.js"></script>
 </body>
 </html>

@@ -109,6 +109,14 @@ h1
     background-color: #203653;
 }
 
+#newQuoteButton:focus-visible,
+#btnTheme:focus-visible,
+.Navigation a:focus-visible 
+{
+    outline: 3px solid #f0a500;
+    outline-offset: 4px;
+}
+
 #newQuoteButton:disabled 
 {
     opacity: 0.6;
@@ -118,11 +126,15 @@ h1
 #loadingMessage 
 {
     color: #287fbd;
+    font-weight: bold;
+    margin-top: 15px;
 }
 
 #errorMessage 
 {
     color: #c0392b;
+    font-weight: bold;
+    margin-top: 15px;
 }
 
 footer {
@@ -202,6 +214,59 @@ body.dark-theme {
     color: white;
 }
 
-.dark-theme #btnTheme:hover {
+.dark-theme #btnTheme:hover 
+{
+    background-color: #5488ba;
+}
+
+@media (max-width: 400px) 
+{
+    .Navigation {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .Navigation li:last-child {
+        margin-left: 0;
+    }
+
+    #btnTheme {
+        width: 100%;
+    }
+
+    .QuoteCard {
+        padding: 18px;
+    }
+
+    #newQuoteButton {
+        width: 100%;
+    }
+}
+
+#btnLanguage {
+    background-color: #287fbd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btnLanguage:hover {
+    background-color: #203653;
+}
+
+#btnLanguage:focus-visible {
+    outline: 3px solid #f0a500;
+    outline-offset: 4px;
+}
+
+.dark-theme #btnLanguage {
+    background-color: #416b9b;
+    color: white;
+}
+
+.dark-theme #btnLanguage:hover {
     background-color: #5488ba;
 }
